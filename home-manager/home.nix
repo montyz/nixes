@@ -41,6 +41,7 @@
     pkgs.pstoedit
     pkgs.python313Packages.gtts
     pkgs.ripgrep
+    pkgs.rust
     pkgs.sshfs
     pkgs.tldr
     pkgs.tree
