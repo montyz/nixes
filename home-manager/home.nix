@@ -18,6 +18,7 @@
     pkgs.bashInteractive
     pkgs.bat
     pkgs.bun
+    pkgs.cmake
     pkgs.curl
     pkgs.docker
     pkgs.docker-compose
