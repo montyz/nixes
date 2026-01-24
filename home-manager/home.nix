@@ -25,6 +25,7 @@
     pkgs.eza
     pkgs.fd
     pkgs.fig2dev
+    pkgs.fontconfig
     pkgs.fontforge
     pkgs.gcal
     pkgs.gcalcli
