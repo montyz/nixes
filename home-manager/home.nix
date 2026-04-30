@@ -49,7 +49,6 @@
     pkgs.watch
     pkgs.wget
     pkgs.ytfzf
-    # pkgs.yt-dlp
     pkgs.ueberzugpp
     pkgs.uv
     pkgs.zoxide
@@ -111,6 +110,13 @@
       enable = true;
       nix-direnv.enable = true;
     };
+  programs.yt-dlp = {
+  enable = false; # still won't allow auto-update, so disabling
+  settings = {
+      update = true; # Enables built-in auto-update
+    };
+  };
+
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
   home.shellAliases = {
