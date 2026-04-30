@@ -109,7 +109,7 @@
       nix-direnv.enable = true;
     };
   programs.yt-dlp = {
-  enable = true;
+  enable = false;
   settings = {
       update = true; # Enables built-in auto-update
     };
