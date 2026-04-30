@@ -25,7 +25,6 @@
     pkgs.eza
     pkgs.fd
     pkgs.fig2dev
-    pkgs.fontconfig
     pkgs.fontforge
     pkgs.gcal
     pkgs.gcalcli
@@ -50,7 +49,7 @@
     pkgs.watch
     pkgs.wget
     pkgs.ytfzf
-    pkgs.yt-dlp
+    # pkgs.yt-dlp
     pkgs.ueberzugpp
     pkgs.uv
     pkgs.zoxide
