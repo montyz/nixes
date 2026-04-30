@@ -109,7 +109,7 @@
       nix-direnv.enable = true;
     };
   programs.yt-dlp = {
-  enable = false;
+  enable = false; # still won't allow auto-update, so disabling
   settings = {
       update = true; # Enables built-in auto-update
     };
