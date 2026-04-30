@@ -24,6 +24,7 @@
     pkgs.docker-compose
     pkgs.eza
     pkgs.fd
+    pkgs.ffmpeg
     pkgs.fig2dev
     pkgs.fontforge
     pkgs.gcal
