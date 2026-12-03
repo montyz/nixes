@@ -51,7 +51,7 @@
     pkgs.wget
     pkgs.ytfzf
     pkgs.ueberzugpp
-    pkgs.uv
+    # pkgs.uv
     pkgs.zoxide
   ];
 
